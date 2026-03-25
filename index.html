@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Love ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <img src="5.webp" width="200">
+  <h2>Hello sir mekosam okati chesanu😍</h2>
+  <p>Enti Chustunav kindha button kanipistaledha click chey bey</p>
+
+  <button onclick="celebrate()">Ento cheppana</button>
+</div>
+
+<!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+// Confetti + Next Page
+function celebrate() {
+  window.location.href = "1.html";
+  confetti({
+    particleCount: 150,
+    spread: 100,
+    origin: { y: 0.6 }
+  });
+
+  setTimeout(() => {
+    window.location.href = "1.html";
+  }, 1500);
+}
+
+// Floating Hearts
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>

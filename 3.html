@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Question ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Cute GIF -->
+  
+
+  <h2>Gift box open chey 💖</h2>
+
+  <!-- Gift Button -->
+  <img src="gift.webp" width="170" onclick="openGift()" style="cursor:pointer;">
+
+</div>
+
+
+<script>
+// Floating Hearts again
+function openGift() {
+  window.location.href ="4.html";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>

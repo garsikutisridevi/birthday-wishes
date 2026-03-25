@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Question ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <img src="giphy.webp" width="200">
+  <h2>"Naku telusu lee 😍❤️ Hate you Pichodaa!"</h2>
+
+  <button onclick="celebrate3()">Sare epuduu cheptha</button>
+</div>
+
+<script>
+// Floating Hearts again
+function celebrate3() {
+  window.location.href = "3.html";
+  confetti({
+    particleCount: 150,
+    spread: 100,
+    origin: { y: 0.6 }
+  });
+
+  setTimeout(() => {
+    window.location.href = "3.html";
+  }, 1500);
+}
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>

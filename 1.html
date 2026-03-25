@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Question ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <img src="6.webp" width="200">
+  <h2>Mundhu edhi cheppu 😏❤️</h2>
+  <h2>Nen ante istamenaa? ❤️</h2>
+
+  <button onclick="yesClicked()">Yes ❤️</button>
+
+  <button id="noBtn" onmouseover="moveButton()">No ❌</button>
+
+</div>
+
+<script>
+// Floating Hearts again
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 500);
+
+function yesClicked() {
+  window.location.href = "2.html";
+}
+
+let count = 0;
+function moveButton() {
+  count++;
+
+  const btn = document.getElementById("noBtn");
+
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+
+  btn.style.position = "absolute";
+  btn.style.left = x + "px";
+  btn.style.top = y + "px";
+
+  if(count > 5){
+    alert("Chaluu apuuu musukuni yes click chey😂");
+  }
+}
+
+</script>
+
+</body>
+</html>
